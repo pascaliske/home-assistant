@@ -94,31 +94,16 @@ cards:
                   value: 'unavailable'
               card:
                 type: entities
-                title: Epson ET-2750
+                title: Epson ET-2950
                 icon: mdi:printer
                 show_header_toggle: false
                 entities: []
               entities:
-                - entity: sensor.epson_et_2750_series
-                - entity: sensor.epson_et_2750_series_black_ink
-                - entity: sensor.epson_et_2750_series_cyan_ink
-                - entity: sensor.epson_et_2750_series_magenta_ink
-                - entity: sensor.epson_et_2750_series_yellow_ink
-            - type: entity-filter
-              show_empty: false
-              state_filter:
-                - operator: '!='
-                  value: 'unavailable'
-              card:
-                type: entities
-                title: Canon MX-470
-                icon: mdi:printer
-                show_header_toggle: false
-                entities: []
-              entities:
-                - entity: sensor.canon_mx470_series
-                - entity: sensor.canon_mx470_series_black
-                - entity: sensor.canon_mx470_series_color
+                - entity: sensor.epson_et_2950_series
+                - entity: sensor.epson_et_2950_series_black_ink
+                - entity: sensor.epson_et_2950_series_cyan_ink
+                - entity: sensor.epson_et_2950_series_magenta_ink
+                - entity: sensor.epson_et_2950_series_yellow_ink
         - type: vertical-stack
           cards:
             - type: entity-filter
@@ -416,62 +401,6 @@ cards:
             - type: entities
               title: Tailscale
               entities:
-                - type: custom:multiple-entity-row
-                  entity: sensor.coruscant_last_seen
-                  name: Coruscant
-                  icon: mdi:server
-                  state_header: Last Seen
-                  format: total
-                  secondary_info:
-                    entity: sensor.coruscant_ip_address
-                    name: false
-                  entities:
-                    - entity: binary_sensor.coruscant_client
-                      name: false
-                      hide_unavailable: true
-                      hide_if: 'off'
-                - type: custom:multiple-entity-row
-                  entity: sensor.dathomir_last_seen
-                  name: Dathomir
-                  icon: mdi:server
-                  state_header: Last Seen
-                  format: total
-                  secondary_info:
-                    entity: sensor.dathomir_ip_address
-                    name: false
-                  entities:
-                    - entity: binary_sensor.dathomir_client
-                      name: false
-                      hide_unavailable: true
-                      hide_if: 'off'
-                - type: custom:multiple-entity-row
-                  entity: sensor.mustafar_last_seen
-                  name: Mustafar
-                  icon: mdi:server
-                  state_header: Last Seen
-                  format: total
-                  secondary_info:
-                    entity: sensor.mustafar_ip_address
-                    name: false
-                  entities:
-                    - entity: binary_sensor.mustafar_client
-                      name: false
-                      hide_unavailable: true
-                      hide_if: 'off'
-                - type: custom:multiple-entity-row
-                  entity: sensor.jakku_last_seen
-                  name: Jakku
-                  icon: mdi:server
-                  state_header: Last Seen
-                  format: total
-                  secondary_info:
-                    entity: sensor.jakku_ip_address
-                    name: false
-                  entities:
-                    - entity: binary_sensor.jakku_client
-                      name: false
-                      hide_unavailable: true
-                      hide_if: 'off'
                 - type: custom:multiple-entity-row
                   entity: sensor.ryloth_last_seen
                   name: Ryloth
