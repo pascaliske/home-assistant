@@ -28,7 +28,6 @@ logger:
     homeassistant.components.upnp: warn
     homeassistant.components.ipp: warn
     pyhap.hap_server: warn
-    fritzconnection: info
 
 # database recorder
 recorder:

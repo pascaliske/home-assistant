@@ -17,32 +17,10 @@ cards:
             - type: horizontal-stack
               cards:
                 - type: sensor
-                  name: Public IP
-                  graph: none
-                  icon: mdi:web
-                  entity: sensor.fritz_box_public_ip
-                - type: sensor
                   name: Last Boot
                   graph: none
                   icon: mdi:clock-outline
                   entity: sensor.relative_last_boot
-            - type: horizontal-stack
-              cards:
-                - type: sensor
-                  name: Downstream
-                  graph: none
-                  icon: mdi:arrow-down
-                  entity: sensor.fritz_box_downstream_percentage
-                - type: sensor
-                  name: Upstream
-                  graph: none
-                  icon: mdi:arrow-up
-                  entity: sensor.fritz_box_upstream_percentage
-                - type: sensor
-                  name: Uptime
-                  graph: none
-                  icon: mdi:clock-outline
-                  entity: sensor.fritz_box_connection_uptime
             - type: entity-filter
               show_empty: false
               state_filter:

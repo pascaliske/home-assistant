@@ -10,12 +10,12 @@ homekit:
     include_entity_globs:
       - sensor.*_lumi_*
       - binary_sensor.*_lumi_*
-    include_entities:
-      - sensor.cpu_temperature
-    exclude_entities:
-      - switch.network_controller
-    exclude_entity_globs:
-      - switch.fritz_box_*
+    # include_entities:
+    #   - sensor.abc
+    # exclude_entities:
+    #   - switch.abc
+    # exclude_entity_globs:
+    #   - switch.abc-*
   entity_config:
     media_player.spotify_pascal_iske:
       feature_list:
