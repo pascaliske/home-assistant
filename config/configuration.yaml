@@ -4,10 +4,8 @@ homeassistant:
   auth_providers:
     - type: trusted_networks
       trusted_networks:
-        - !secret ip_vpn
         - !secret ip_mandalore
         - !secret ip_pascals_iphone
-        - !secret ip_pascals_ipad
       allow_bypass_login: true
     - type: homeassistant
 lovelace:
