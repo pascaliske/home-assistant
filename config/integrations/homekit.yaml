@@ -1,6 +1,6 @@
 homekit:
   name: Home Assistant
-  advertise_ip: !secret ip_dathomir
+  advertise_ip: !env_var NODE_IP
   port: 31063
   filter:
     include_domains:
