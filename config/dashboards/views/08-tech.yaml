@@ -99,11 +99,11 @@ cards:
                 show_header_toggle: false
                 entities: []
               entities:
-                - entity: sensor.epson_et_2950_series
-                - entity: sensor.epson_et_2950_series_black_ink
-                - entity: sensor.epson_et_2950_series_cyan_ink
-                - entity: sensor.epson_et_2950_series_magenta_ink
-                - entity: sensor.epson_et_2950_series_yellow_ink
+                - entity: sensor.office_epson_et_2950_series
+                - entity: sensor.office_epson_et_2950_series_black
+                - entity: sensor.office_epson_et_2950_series_cyan
+                - entity: sensor.office_epson_et_2950_series_magenta
+                - entity: sensor.office_epson_et_2950_series_yellow
         - type: vertical-stack
           cards:
             - type: entity-filter

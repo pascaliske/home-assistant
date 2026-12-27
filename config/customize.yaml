@@ -49,16 +49,16 @@ light.office_desk_wled:
   icon: mdi:string-lights
 
 # other
-sensor.epson_et_2750_series:
+sensor.office_epson_et_2950_series:
   friendly_name: State
   icon: mdi:flash
-sensor.epson_et_2750_series_black_ink:
+sensor.office_epson_et_2950_series_black:
   friendly_name: Black Ink
-sensor.epson_et_2750_series_cyan_ink:
+sensor.office_epson_et_2950_series_cyan:
   friendly_name: Cyan Ink
-sensor.epson_et_2750_series_magenta_ink:
+sensor.office_epson_et_2950_series_magenta:
   friendly_name: Magenta Ink
-sensor.epson_et_2750_series_yellow_ink:
+sensor.office_epson_et_2950_series_yellow:
   friendly_name: Yellow Ink
 sensor.tankerkoenig_car_tank_24_diesel:
   friendly_name: Neumann Diesel
